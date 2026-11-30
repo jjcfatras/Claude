@@ -164,8 +164,6 @@ Before claiming done, invoke the **`superpowers:verification-before-completion` 
 
 If a change is genuinely testable but you couldn't run the suite, say so plainly and include the test you would have written. An honest "uncovered, here's the test I'd add" is worth more than a green you never saw.
 
-For API-level behavior, `/jira:create-tests` builds a runnable Postman QA collection from the same ticket — worth mentioning to the user as an optional next step, but it's user-invoked only, so don't try to call it yourself.
-
 ## Worktree teardown
 
 Run this on every exit after Worktree setup — skip it entirely if setup found the session already in a linked worktree. Which branch applies depends on whether any file was edited:
